@@ -1,1 +1,1 @@
-# MENOLI-AI-NOVO
+web: gunicorn main:app
